@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "project": "proposal-followup-planner",
+  "settings": {
+    "currency": "USD",
+    "maxAttempts": 3
+  },
+  "records": [
+    {
+      "id": "proposal-1",
+      "name": "Maple Studio",
+      "email": "buyer@example.com",
+      "owner": "Amina",
+      "amount": 3000,
+      "sent": "2026-11-05",
+      "nextDate": "2026-11-14",
+      "attempts": 1,
+      "status": "open",
+      "consent": true,
+      "context": "the customer portal proposal"
+    },
+    {
+      "id": "proposal-2",
+      "name": "River Foods",
+      "email": "team@example.com",
+      "owner": "Bilal",
+      "amount": 1500,
+      "sent": "2026-11-01",
+      "nextDate": "2026-11-12",
+      "attempts": 3,
+      "status": "open",
+      "consent": true,
+      "context": "the inventory dashboard"
+    }
+  ]
+}
