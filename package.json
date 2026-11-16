@@ -1,6 +1,6 @@
 {
   "name": "@ataraxydevelopers/proposal-followup-planner",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "type": "module",
   "description": "Keep proposal follow-ups timely, specific, and respectful.",
